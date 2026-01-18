@@ -9,7 +9,10 @@ import {
     Options,
 } from '@nolebase/vitepress-plugin-enhanced-readabilities/client'
 import '@nolebase/vitepress-plugin-enhanced-readabilities/client/style.css'
+import '@nolebase/vitepress-plugin-enhanced-mark/client/style.css'
 import ICPFooter from '../../components/ICPFooter.vue'
+import BSButton from '../../components/BSButton.vue'
+import BSSection from '../../components/BSSection.vue'
 
 //import './styles/vars.css'
 //import './styles/main.css'
@@ -36,7 +39,9 @@ export const Theme: ThemeConfig = {
                 defaultToggle: true,
             },
         } as Options)
-            .component("ICPFooter", ICPFooter);
+            .component("ICPFooter", ICPFooter)
+            .component("BSButton", BSButton)
+            .component("BSSection", BSSection)
     },
 }
 

@@ -8,6 +8,9 @@ importers:
 
   .:
     devDependencies:
+      '@nolebase/vitepress-plugin-enhanced-mark':
+        specifier: ^2.18.2
+        version: 2.18.2(vitepress@2.0.0-alpha.15(@algolia/client-search@5.46.3)(less@4.5.1)(postcss@8.5.6)(react@19.2.3)(search-insights@2.17.3))
       '@nolebase/vitepress-plugin-enhanced-readabilities':
         specifier: ^2.18.2
         version: 2.18.2(vitepress@2.0.0-alpha.15(@algolia/client-search@5.46.3)(less@4.5.1)(postcss@8.5.6)(react@19.2.3)(search-insights@2.17.3))(vue@3.5.26)
@@ -361,6 +364,11 @@ packages:
     peerDependencies:
       vitepress: ^1.5.0 || ^2.0.0-alpha.1
       vue: '>= 3.5.18'
+
+  '@nolebase/vitepress-plugin-enhanced-mark@2.18.2':
+    resolution: {integrity: sha512-MwdzJuUoGBZLuhKttXs5UX7APqYU37mBywle3hRAlythXIOrnCT1fQyU6zQ8SJCXkojuCUS3N3whQTA2Cmf16Q==}
+    peerDependencies:
+      vitepress: ^1.5.0 || ^2.0.0-alpha.1
 
   '@nolebase/vitepress-plugin-enhanced-readabilities@2.18.2':
     resolution: {integrity: sha512-fDhdZBSJL2qs/1xac0PtJfU5UI7b36ffVPYgzM8Ig2NjqMJ7cBvrTTPGq03lUeMjK7GD7fItAKudaP+ZrtMg8w==}
@@ -1524,6 +1532,11 @@ snapshots:
       less: 4.5.1
       vitepress: 2.0.0-alpha.15(@algolia/client-search@5.46.3)(less@4.5.1)(postcss@8.5.6)(react@19.2.3)(search-insights@2.17.3)
       vue: 3.5.26
+
+  '@nolebase/vitepress-plugin-enhanced-mark@2.18.2(vitepress@2.0.0-alpha.15(@algolia/client-search@5.46.3)(less@4.5.1)(postcss@8.5.6)(react@19.2.3)(search-insights@2.17.3))':
+    dependencies:
+      less: 4.5.1
+      vitepress: 2.0.0-alpha.15(@algolia/client-search@5.46.3)(less@4.5.1)(postcss@8.5.6)(react@19.2.3)(search-insights@2.17.3)
 
   '@nolebase/vitepress-plugin-enhanced-readabilities@2.18.2(vitepress@2.0.0-alpha.15(@algolia/client-search@5.46.3)(less@4.5.1)(postcss@8.5.6)(react@19.2.3)(search-insights@2.17.3))(vue@3.5.26)':
     dependencies:
